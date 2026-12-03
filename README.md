@@ -85,7 +85,7 @@ The supplier behavior can also be configured with environment variables `SUPPLIE
 ## Tests
 
 ```bash
-npm test -w backend
+NODE_OPTIONS=--experimental-vm-modules npm test -w backend
 ```
 
 The suite includes unit tests for deterministic cheapest-rate selection and Temporal workflow tests using Temporal's time-skipping test environment. Supplier activity behavior can be replaced with test activity implementations so tests do not depend on live network calls.
